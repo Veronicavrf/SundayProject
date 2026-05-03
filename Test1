@@ -1,0 +1,8 @@
+# Write "Hello world!" to a file
+with open("hello_world.txt", "w") as file:
+    file.write("Hello world!")
+
+# Read "Hello world!" from the file
+with open("hello_world.txt", "r") as file:
+    content = file.read()
+    print(content)
